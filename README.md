@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 The Red Line Theorem
+#  The Red Line Theorem
 
 ### *A Unified Framework for Market Timing Using Only One Horizontal Line and Zero Self-Doubt*
 
